@@ -73,7 +73,18 @@ row3 = QHBoxLayout()
 main_window.show()
 app.exec_()
 
+----------------------------------
+# Import all Modules
 
+
+# App Class
+    # Main App Objects  & settings
+
+    # Create Objects
+
+    # Design App with Layouts
+
+# Run the App
 
 
 
