@@ -24,8 +24,8 @@ Tutorial: Code with Josh – Python App Development: Build Modern GUIs in 7 Hour
 - [done] Building an Image Editor Application
 - [done] Introduction to Pillow (PIL) in Python
 - [done] Implement Pillow with PyQt and os module
-- [ongoing]Learn to Use Lambda Functions in Python
-- Build a SQL Expense Tracker
+- [done]Learn to Use Lambda Functions in Python
+- [ongoing] Build a SQL Expense Tracker
 - Introduction to SQL with Python
 - Build an Interest Rate Calculator with Matplotlib
 - Introduction to Data Visualization with Matplotlib
@@ -39,8 +39,8 @@ Tutorial: Code with Josh – Python App Development: Build Modern GUIs in 7 Hour
 Exercises and mini-projects completed throughout the tutorial.
 - [done] Starter App
 - [done] Calculator
-- [ ] Image Editor
-- [ ] Expense Tracker
+- [done] Image Editor
+- [ongoing] Expense Tracker
 - [ ] Interest Rate Finder
 
 
