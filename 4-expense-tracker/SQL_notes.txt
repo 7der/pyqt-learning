@@ -1,0 +1,9 @@
+.prepare() - Checks the provided SQL query string to ensure it is valid.
+.addBindValue() - Put the information into a column in our database.
+.exec() - Execute queries and adds them to our database.
+.toString() - Converts an object into its string representation.
+.date() - Converts as input in our case, into a date.
+.setDate() - This will set the date or update the date. 
+.currentDate() - Get the live current date.
+.currentText() - Get the current selected text from a dropdown list.
+.
