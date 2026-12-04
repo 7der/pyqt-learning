@@ -39,7 +39,7 @@ class Expense_Tracker(QWidget):
         
         # Main App Objects  & settings
         self.setFixedSize(550, 500)
-        self.setWindowTitle("Expense Tracker 2.0")
+        self.setWindowTitle("Expense Tracker")
 
         text_date = QLabel("Date: ")
         text_category = QLabel("Category: ")
