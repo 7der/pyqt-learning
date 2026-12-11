@@ -3,6 +3,7 @@ from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import QApplication, QWidget, QPushButton , QVBoxLayout, QHBoxLayout , QGridLayout , QLineEdit ,QMessageBox
 from PyQt5.QtGui import QFont  
 import ui_popup_msgbox
+import sys
 
 
 class CalcApp(QWidget):
@@ -39,7 +40,9 @@ class CalcApp(QWidget):
             for text in self.buttons:
                 button = QPushButton(text)
                 button.clicked.connect(self.button_clicked)
-                button.setStyleSheet("QPushButton { font: 25pt Yu Gothic UI; padding: 10 px; background-color: #000000; color: white; }") # sets the font of the buttons to Comic Sans Ms, size 14
+                button.setStyleSheet("QPushButton { font: 25pt Yu Gothic UI; padding: 10 px; background-color: #000000; color: white; }") 
+                # button.setStyleSheet("QPushButton { font: 25pt Yu Gothic UI; padding: 10 px; background-color: #3498db; color: #ffffff; border-radius: 6px, border: 1px solid #2980b9 }") 
+                
                 self.grid.addWidget(button, row, col)
                 col += 1
                 if col > 2:
@@ -69,6 +72,7 @@ class CalcApp(QWidget):
                         if self.password == "1234":
                                 print("Access granted")
                                 ui_popup_msgbox.show_info_msgbox(self, "Success", "Access Granted")
+                                sys.exit(0)
                         else:
                                 print("Incorrect")
                                 ui_popup_msgbox.show_warn_msgbox(self, "Warning", "Incorrect Password")
