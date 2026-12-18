@@ -1,0 +1,19 @@
+.subplots()
+    - can generate one or more plots in a SINGLE figure.
+
+.plot()
+    - try to plot the data that is given.
+
+.show()
+    - open and displays the plot once completed
+
+.set_xlabel()
+.set_ylabel()
+.set_title()
+    - allows you to give a title to the chart, X axis and Y axis
+
+.figure()
+    - create a new figure or get a reference to an existing figure
+
+.draw()
+    - used to explicitly redraw the figure and update its content

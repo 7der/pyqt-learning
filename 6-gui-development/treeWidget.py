@@ -7,6 +7,8 @@ class TreeWindow(QMainWindow):
         super().__init__()
         self.setWindowTitle("Dictionary to QTreeView")
         self.resize(400, 300)
+        
+
 
         # 1. Your dictionary of keys and lists
         data_dict = {"GET 4,7,8,9 MT": ["Ni Tank", "Sn Tank"],
@@ -27,10 +29,17 @@ class TreeWindow(QMainWindow):
         model.setHorizontalHeaderLabels(["Machine Code / Tank Code"])
         
         # Define colors for rows
-        parent_color = QColor("#FFFFFF") 
-        child_color = QColor("#FFFFFF")
+        parent_color = QColor("#404040") 
+        child_color = QColor("#404040")
         ng_color = QColor("#F69697")
         good_color = "#88e788"
+        font_color = QColor("#646464")
+        
+        for column in range(model.columnCount()):
+            header_item = model.horizontalHeaderItem(column)
+            if header_item:
+                header_item.setBackground(QBrush(font_color))
+
 
         # 4. Use a nested for loop to populate the model from the dictionary
         # Get the invisible root item to serve as the top-level parent
@@ -43,9 +52,15 @@ class TreeWindow(QMainWindow):
             
             # Loop through the list of values and add them as children
             for val in values:
-                child_item = QStandardItem(val)
-                child_item.setBackground(QBrush(child_color))
-                parent_item.appendRow(child_item)
+                if val == "Acid Tank" or  val == "Sn Tank 4 Extol":
+                    child_item = QStandardItem(val)
+                    child_item.setBackground(QBrush(ng_color))
+                    parent_item.appendRow(child_item)
+                else:
+                    child_item = QStandardItem(val)
+                    child_item.setBackground(QBrush(child_color))
+                    parent_item.appendRow(child_item)
+
             
             # Append the parent branch to the root of the tree
             root_item.appendRow(parent_item)
@@ -57,6 +72,13 @@ class TreeWindow(QMainWindow):
         
         # Optional: Auto-expand all sections on launch
         self.tree_view.expandAll()
+        
+        self.setStyleSheet("""
+                    QWidget {background-color: #404040;
+                    color: white;
+                    }
+                 
+                    """)
 
 if __name__ == "__main__":
     app = QApplication(sys.argv)

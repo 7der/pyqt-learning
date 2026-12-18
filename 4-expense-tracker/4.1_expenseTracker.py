@@ -1,13 +1,9 @@
 # Import Modules
-import os
 from PyQt5.QtWidgets import QApplication, QWidget, QLabel, QComboBox, QTableWidget, QTableWidgetItem, QDateEdit,QPushButton ,QLineEdit, QVBoxLayout, QHBoxLayout , QComboBox , QListWidget, QFileDialog, QMessageBox # type: ignore
 from PyQt5 .QtCore import Qt, QDate # type: ignore
-from PyQt5.QtGui import QPixmap
-from PIL import Image, ImageFilter, ImageEnhance
-from pathlib import Path
 from PyQt5.QtSql import QSqlDatabase, QSqlQuery
-
 import sys
+
 #App Settings
 # app = QApplication([])
 # main_window = QWidget()
